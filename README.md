@@ -43,7 +43,7 @@ npm run basic  # ESM-compatible bot
 
 #### Plugin Development
 - **[🔌 Plugin Types](https://github.com/Localacct21/iron-anarchy-minecraft-bot/wiki/Plugin-Types)** - Available plugin types
-- **[📦 Plugin API](https://github.com/Localacct21/iron-anarchy-minecraft-bot/wiki/Plugin-Api)** - Plugin development API
+- **[📦 Plugin API](https://github.com/Localacct21/iron-anarchy-minecraft-bot/wiki/API-Reference#plugin-api)** - Plugin development API
 - **[🧪 Testing](tests/)** - Testing your plugins
 
 ### 🔧 Troubleshooting & Support
@@ -51,11 +51,11 @@ npm run basic  # ESM-compatible bot
 #### Problem Resolution
 - **[🐛 ESM Troubleshooting](https://github.com/Localacct21/iron-anarchy-minecraft-bot/wiki/ESM-Troubleshooting-Guide)** - ESM-specific issues
 - **[🔧 General Troubleshooting](TROUBLESHOOTING.md)** - Common issues and solutions
-- **[📊 Performance](https://github.com/Localacct21/iron-anarchy-minecraft-bot/wiki/Performance)** - Optimization tips
+- **[📊 Performance](TROUBLESHOOTING.md#performance-issues)** - Optimization tips
 
 #### System Administration
-- **[📝 Logs](https://github.com/Localacct21/iron-anarchy-minecraft-bot/wiki/Logs)** - Understanding bot logs
-- **[❤️ Health Checks](https://github.com/Localacct21/iron-anarchy-minecraft-bot/wiki/Health-Checks)** - Monitoring bot health
+- **[📝 Logs](TROUBLESHOOTING.md#log-analysis)** - Understanding bot logs
+- **[❤️ Health Checks](TROUBLESHOOTING.md#health-checks)** - Monitoring bot health
 
 ## 🎯 Features
 
@@ -253,7 +253,7 @@ npm run test:startup
 
 ### For Developers
 - [ ] Check [ESM Compatibility Guide](https://github.com/Localacct21/iron-anarchy-minecraft-bot/wiki/ESM-Compatibility-Guide)
-- [ ] Review [Plugin Development](https://github.com/Localacct21/iron-anarchy-minecraft-bot/wiki/Plugin-Development)
+- [ ] Review [Plugin Development](CONTRIBUTING.md#-plugin-development)
 - [ ] Test with ESM modules
 - [ ] Update to dynamic imports
 - [ ] Submit pull requests
